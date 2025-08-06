@@ -1,0 +1,8 @@
+// @import '../assets/login-back.jpg';
+.loginBack{
+    background-image: url('../assets/aboutHeader.jpg'), linear-gradient(rgba(39, 39, 39, 0.87),rgba(39, 39, 39, 0.87)) ;
+    background-size: cover;
+background-position: center;
+
+background-blend-mode: overlay;
+}
